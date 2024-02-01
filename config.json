@@ -1,13 +1,13 @@
 {   
     "bot1": {
-        "source": "https://github.com/<GitHub Username>/<repo1>.git",
+        "source": "https://github.com/nero-bc/MERGE-BOT.git",
         "env": {
-            "TOKEN": ""
+            "CONFIG_FILE_URL": "https://gist.githubusercontent.com/nero-bc/48db4761d3103e9e5bf4384102293a37/raw/any-name.env"
         },
-        "run": ""
+        "run": "start.sh"
     },
     "bot2": {
-        "source": "https://github.com/<GitHub Username>/<repo2>.git",
+        "source": ".git",
         "env": {
             "TOKEN": ""
         },
