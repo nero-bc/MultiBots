@@ -4,7 +4,7 @@
         "env": {
             "CONFIG_FILE_URL": "https://gist.githubusercontent.com/nero-bc/48db4761d3103e9e5bf4384102293a37/raw/any-name.env"
         },
-        "run": "bot.py"
+        "run": "config.py & bot.py"
     },
     "bot2": {
         "source": ".git",
